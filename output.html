@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+
+<title>Prediction Result</title>
+
+<style>
+
+body{
+
+background:#f4f7fb;
+font-family:Arial;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+
+}
+
+.card{
+
+background:white;
+padding:40px;
+border-radius:12px;
+box-shadow:0 0 20px rgba(0,0,0,.2);
+text-align:center;
+width:450px;
+
+}
+
+h1{
+
+color:#2c3e50;
+margin-bottom:20px;
+
+}
+
+.price{
+
+font-size:40px;
+color:green;
+margin:25px 0;
+
+}
+
+a{
+
+text-decoration:none;
+padding:12px 25px;
+background:#3498db;
+color:white;
+border-radius:8px;
+
+}
+
+a:hover{
+
+background:#2980b9;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>Estimated Laptop Price</h1>
+
+<div class="price">
+
+€ {{ prediction }}
+
+</div>
+
+<a href="/">Predict Again</a>
+
+</div>
+
+</body>
+</html>

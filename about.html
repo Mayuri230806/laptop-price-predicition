@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us | Laptop Price Prediction</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f172a,#1e3a8a,#2563eb);
+    color:white;
+}
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:60px auto;
+}
+
+.heading{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.heading h1{
+    font-size:45px;
+    margin-bottom:15px;
+}
+
+.heading p{
+    font-size:18px;
+    color:#dbeafe;
+}
+
+.about-box{
+    display:flex;
+    gap:40px;
+    flex-wrap:wrap;
+    align-items:center;
+}
+
+.left{
+    flex:1;
+}
+
+.left img{
+    width:100%;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.4);
+}
+
+.right{
+    flex:1;
+}
+
+.right h2{
+    font-size:35px;
+    margin-bottom:20px;
+    color:#60a5fa;
+}
+
+.right p{
+    line-height:1.8;
+    color:#e5e7eb;
+    margin-bottom:18px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+    margin-top:60px;
+}
+
+.card{
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+    border-radius:18px;
+    padding:30px;
+    text-align:center;
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    background:#2563eb;
+}
+
+.card h3{
+    font-size:22px;
+    margin:15px 0;
+}
+
+.card p{
+    color:#f1f5f9;
+    line-height:1.6;
+}
+
+.icon{
+    font-size:50px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:35px;
+    padding:14px 35px;
+    background:#38bdf8;
+    color:white;
+    text-decoration:none;
+    border-radius:10px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#0ea5e9;
+}
+
+.footer{
+    text-align:center;
+    margin-top:70px;
+    padding:25px;
+    color:#cbd5e1;
+    border-top:1px solid rgba(255,255,255,.2);
+}
+
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<div class="heading">
+<h1>About Our Project</h1>
+<p>AI Powered Laptop Price Prediction System</p>
+</div>
+
+<div class="about-box">
+
+<div class="left">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSR4A9bGMvn_55nO0sw-Sfci4Q32T1fVlJt5WUphYpvw&s=10" alt="Laptop">
+</div>
+
+<div class="right">
+
+<h2>Who We Are?</h2>
+
+<p>
+Our Laptop Price Prediction System is an intelligent Machine Learning application
+designed to estimate the market price of laptops based on their specifications.
+The model has been trained using real laptop datasets and predicts prices with
+high accuracy.
+</p>
+
+<p>
+Users simply enter laptop specifications like Company, Processor, RAM, Storage,
+Operating System, GPU, Screen Size, Weight and Display Resolution. The trained
+Random Forest Regression model instantly predicts the estimated laptop price.
+</p>
+
+<a href="/" class="btn">Predict Laptop Price</a>
+
+</div>
+
+</div>
+
+<div class="cards">
+
+<div class="card">
+<div class="icon">💻</div>
+<h3>Smart Prediction</h3>
+<p>Uses Machine Learning algorithms to estimate laptop prices accurately.</p>
+</div>
+
+<div class="card">
+<div class="icon">⚡</div>
+<h3>Fast Processing</h3>
+<p>Generates price predictions within seconds after entering specifications.</p>
+</div>
+
+<div class="card">
+<div class="icon">📊</div>
+<h3>Data Driven</h3>
+<p>Prediction is based on real-world laptop datasets and feature engineering.</p>
+</div>
+
+<div class="card">
+<div class="icon">🎯</div>
+<h3>High Accuracy</h3>
+<p>Built using Random Forest Regression for reliable and stable predictions.</p>
+</div>
+
+</div>
+
+<div class="footer">
+© 2026 Laptop Price Prediction System | Developed using Flask & Machine Learning
+</div>
+
+</div>
+
+</body>
+</html>
